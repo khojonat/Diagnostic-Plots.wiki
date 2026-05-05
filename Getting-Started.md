@@ -1,4 +1,4 @@
-The most important file for initializing this package for your setup is `[Sim_params.txt](https://github.com/khojonat/Diagnostic-Plots/blob/main/Sim_params.txt)`. This file contains the following:
+The most important file for initializing this package for your setup is `Sim_params.txt`. This file contains the following:
 
 1. Paths to where your data (snapshots and group catalogs) live and where your plots will be made
 2. Which simulation code you're using

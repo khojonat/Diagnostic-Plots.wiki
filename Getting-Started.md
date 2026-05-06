@@ -9,13 +9,12 @@ These should all be set before you run any scripts in the package! Setting a fla
 In the `scripts` folder you'll find the main workhorses of the package. Here is a brief explanation of the files therein:
 
 Helpers
-1. `read_sobol.py`:
-2. `load_sim_data.py`:
+1. `helpers.py`: Contains all of the helper functions that the plot producing scripts need, including data loading, halo selecting, reading from a sobol sequence (if used), etc. In more detail, halo selection is either done via a predetermined target halo mass (via e.g. a sobol sequencing) or by specifying in `Sim_params.txt` what mass halo you want to target. This file also contains functions to calculate the rotational properties of the target halo and store them in `sim_data` (see function `compute_rotation_curve_and_save`). 
 
 Diagnostic plot producers
-1. `Kennicutt_Schmidt.py`: 
-2. `SFR_history.py`: 
-3. `Stellar_Halo_mass.py`: 
-4. `Tully_Fisher.py`: 
-5. `density_2d.py`: 
-6. `rotation_curve.py`: 
+1. `Kennicutt_Schmidt.py`: Produces a Kennicutt-Schmidt plot for the target halo. This is done by taking radial bins and calculating the gas surface density and star formation rate density in these bins. Simulation data is compared to observational data.
+2. `SFR_history.py`: Produces a plot of the star formation rate history for the target halo, assuming many snapshots exist from the simulation. For arepo, the star formation rate is taken directly from the gas particles, but for gizmo the number of stars with ages less than 500 Myr is taken to be "recent" and this is averaged over time. This is done so the SFR history plots aren't just empty, but the large time span admittedly smooths out the history greatly.
+3. `Stellar_Halo_mass.py`: Produces a stellar mass-halo mass plot for the target halo. Observational data and other simulations are plotted for comparison.
+4. `Tully_Fisher.py`: Produces a Tully-Fisher relation plot for the target halo. Observational data and other simulations are plotted for comparison.
+5. `density_2d.py`: Produces 2d histograms of the dark matter, gas, and stars in the target halo. This is done by plotting a mass-weighted slice through the halo along the x and y directions, without integrating along the z direction, for simplicty.
+6. `rotation_curve.py`: Produces a rotation curve plot of the target halo. 

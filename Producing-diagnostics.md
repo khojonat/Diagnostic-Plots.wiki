@@ -21,10 +21,13 @@ Here are some examples of what these plots might look like:
 5. density_2d.py: 
 
 Dark Matter: 
+
 <img width="590" height="421" alt="FIRE2_MW_run_24_dm_density" src="https://github.com/user-attachments/assets/62897a99-6e31-4834-b197-9a9e7ef21fd2" />
 Gas: 
+
 <img width="590" height="362" alt="FIRE2_MW_run_24_gas_density" src="https://github.com/user-attachments/assets/de9127fb-000c-4208-bc09-9a5bcb8845cf" />
 Stars: 
+
 <img width="590" height="456" alt="FIRE2_MW_run_24_stellar_density" src="https://github.com/user-attachments/assets/f4504e5c-d6b6-424d-b985-2a3b5fe40aaa" />
 
 6. rotation_curve.py: 

@@ -17,4 +17,4 @@ Diagnostic plot producers
 3. `Stellar_Halo_mass.py`: Produces a stellar mass-halo mass plot for the target halo. Observational data and other simulations are plotted for comparison.
 4. `Tully_Fisher.py`: Produces a Tully-Fisher relation plot for the target halo. Observational data and other simulations are plotted for comparison.
 5. `density_2d.py`: Produces 2d histograms of the dark matter, gas, and stars in the target halo. This is done by plotting a mass-weighted slice through the halo along the x and y directions, without integrating along the z direction, for simplicty.
-6. `rotation_curve.py`: Produces a rotation curve plot of the target halo. 
+6. `rotation_curve.py`: Produces a rotation curve plot of the target halo. This is done by summing the mass within a range of radii and assuming that at each radius, $v_{rot} = \frac{GM_{cum}}{r}$. Rotation curves are calculated and plotted for the dark matter, gas, stars, and total mass contributions.

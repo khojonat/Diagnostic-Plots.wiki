@@ -7,21 +7,21 @@ The scripts will produce a new plot for each diagnostic, and should all be made 
 Here are some examples of what these plots might look like:
 
 1. Kennicutt_Schmidt.py: 
-<img width="590" height="590" alt="Kennicutt_Schmidt_run24" src="https://github.com/user-attachments/assets/456c14da-fa95-4bf3-8b30-493d8ab21990" />
+<img width="590" height="590" alt="Kennicutt_Schmidt_run_24" src="https://github.com/user-attachments/assets/7b91a149-906c-4a72-bb94-4be8a0b28394" />
 
 2. SFR_history.py: 
-<img width="690" height="490" alt="SFR_history_run24" src="https://github.com/user-attachments/assets/29e6925a-de5a-40d8-9138-e81e3e3fd101" />
+<img width="690" height="490" alt="SFR_history_run_24" src="https://github.com/user-attachments/assets/b5b5d28a-fcc6-423b-bcd5-df57fc044c33" />
 
 3. Stellar_Halo_mass.py: 
-<img width="696" height="534" alt="Run_24_Halo_Stellar_mass_alt" src="https://github.com/user-attachments/assets/b1f3974d-e9ea-45ec-9681-4b853172f74e" />
+<img width="696" height="534" alt="Halo_Stellar_mass_run_24" src="https://github.com/user-attachments/assets/10a57b08-d934-4b00-a49f-9964844d9239" />
 
 4. Tully_Fisher.py: 
-<img width="590" height="590" alt="FIRE2_MW_run24_TF" src="https://github.com/user-attachments/assets/4db83386-3ea3-4de4-9daf-82a3799b431b" />
+<img width="590" height="590" alt="run_24_TullyFisher" src="https://github.com/user-attachments/assets/c859d1ec-2e1d-46c1-85ee-0ce36ba3b1f0" />
 
 5. density_2d.py: 
-Dark Matter: <img width="590" height="429" alt="FIRE2_MW_run24_dm_density" src="https://github.com/user-attachments/assets/fed4720a-9fc5-4dc2-9975-7c8d70f8c6ef" />
-Gas: <img width="590" height="418" alt="FIRE2_MW_run24_gas_density" src="https://github.com/user-attachments/assets/d25ed08a-6af6-48d0-8a94-4702ecd3fe15" />
-Stars: <img width="590" height="453" alt="FIRE2_MW_run24_stellar_density" src="https://github.com/user-attachments/assets/e4d288f2-854b-4e99-b2f8-dcf979df9d00" />
+Dark Matter: <img width="590" height="421" alt="FIRE2_MW_run_24_dm_density" src="https://github.com/user-attachments/assets/62897a99-6e31-4834-b197-9a9e7ef21fd2" />
+Gas: <img width="590" height="362" alt="FIRE2_MW_run_24_gas_density" src="https://github.com/user-attachments/assets/de9127fb-000c-4208-bc09-9a5bcb8845cf" />
+Stars: <img width="590" height="456" alt="FIRE2_MW_run_24_stellar_density" src="https://github.com/user-attachments/assets/f4504e5c-d6b6-424d-b985-2a3b5fe40aaa" />
 
 6. rotation_curve.py: 
-<img width="790" height="590" alt="FIRE2_MW_run24_rotation_curve2" src="https://github.com/user-attachments/assets/5e71a0e4-a2e9-470d-9532-bcaea26dface" />
+<img width="790" height="590" alt="rotation_curve2_run_24" src="https://github.com/user-attachments/assets/459431ba-ac64-40a1-88ef-461610425eab" />

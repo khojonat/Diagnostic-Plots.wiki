@@ -9,7 +9,7 @@ These should all be set before you run any scripts in the package! Setting a fla
 In the `scripts` folder you'll find the main workhorses of the package. Here is a brief explanation of the files therein:
 
 Helpers
-1. `helpers.py`: Contains all of the helper functions that the plot producing scripts need, including data loading, halo selecting, reading from a sobol sequence (if used), etc. In more detail, halo selection is either done via a predetermined target halo mass (via e.g. a sobol sequencing) or by specifying in `Sim_params.txt` what mass halo you want to target. This file also contains functions to calculate the rotational properties of the target halo and store them in `sim_data` (see function `compute_rotation_curve_and_save`). 
+1. `helpers.py`: Contains all of the helper functions that the plot producing scripts need, including data loading, halo selecting, reading from a sobol sequence (if used), etc. In more detail, halo selection is either done via a predetermined target halo mass (via e.g. a sobol sequencing) or by specifying in `Sim_params.txt` what mass halo you want to target. This file also contains functions to calculate the rotational properties of the target halo and store them in `sim_data` (see function `compute_rotation_curve_and_save`). Much of the code used in this function was originally written by Alex Garcia (thanks!).
 
 Diagnostic plot producers
 1. `Kennicutt_Schmidt.py`: Produces a Kennicutt-Schmidt plot for the target halo. This is done by taking radial bins and calculating the gas surface density and star formation rate density in these bins. Simulation data is compared to observational data.
